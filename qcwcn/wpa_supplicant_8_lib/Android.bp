@@ -46,6 +46,8 @@ cc_library_static {
     ],
     cflags: [
         "-DCONFIG_ANDROID_LOG",
+        "-DCONFIG_FST",
+        "-DCONFIG_NAN",
         "-DCONFIG_P2P",
         "-Wall",
         "-Werror",
